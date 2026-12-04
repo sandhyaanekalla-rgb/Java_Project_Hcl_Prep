@@ -3,9 +3,9 @@ public abstract class Person {
     private int age;
     private String name;
 
-    public Person(int age, String name) {
-        this.age = age;
-        this.name = name;
+    public Person(int a, String n) {
+        this.age = a;
+        this.name = n;
     }
 
     public int getAge() {
