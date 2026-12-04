@@ -3,7 +3,7 @@ public class College {
 
     static final String clg_name = "LBRCE";
 
-    static int totalStudents = 1;
+    static int totalStudents = 5;
 
     static void countDisplay() {
 
