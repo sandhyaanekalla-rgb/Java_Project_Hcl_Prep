@@ -16,7 +16,7 @@ public class StudentManager {
     public void displayStudents() {
 
         if (students.isEmpty()) {
-            System.out.println("No student found");
+            System.out.println("No stu");
         }
         else {
             for (Student s : students) {
