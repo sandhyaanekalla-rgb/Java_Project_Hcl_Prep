@@ -16,7 +16,7 @@ public class StudentManager {
     public void displayStudents() {
 
         if (students.isEmpty()) {
-            System.out.println("No student found from main branch");
+            System.out.println("No student found from f2 branch");
         }
         else {
             for (Student s : students) {
